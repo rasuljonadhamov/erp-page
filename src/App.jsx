@@ -21,6 +21,10 @@ const router = createBrowserRouter([
         path: "/classes",
         element: <Classes />,
       },
+      {
+        path: "/test",
+        element: <Classes />,
+      }
     ],
   },
 ]);
